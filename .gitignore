@@ -1,0 +1,6 @@
+node_modules
+dist
+*.local
+# Never commit personal training backups to a public repo
+*backup*.json
+bench100-*.json
